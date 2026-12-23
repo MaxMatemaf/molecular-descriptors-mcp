@@ -1,0 +1,9 @@
+*
+!Dockerfile
+!requirements.txt
+!data/
+!data/*.json
+!server.py
+!tools.py
+!calculations.py
+!molecules.py

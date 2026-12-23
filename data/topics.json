@@ -1,0 +1,94 @@
+[
+  {
+    "stems": ["враща", "гибк", "подвижн", "rotat", "flexib", "торсион", "конформ"],
+    "members": ["rd:NumRotatableBonds", "md:nRot", "md:RotRatio", "pd:nRotB", "pd:nRotBt", "pd:RotBFrac", "pd:RotBtFrac", "rd:Phi"]
+  },
+  {
+    "stems": ["полярн", "tpsa"],
+    "members": ["rd:TPSA", "md:TopoPSA", "md:TopoPSA(NO)", "pd:TopoPSA"]
+  },
+  {
+    "stems": ["липофил", "гидрофоб", "октанол", "logp", "lipophil", "hydrophob"],
+    "members": ["rd:MolLogP", "md:SLogP", "pd:CrippenLogP", "pd:XLogP", "pd:ALogP"]
+  },
+  {
+    "stems": ["масс", "вес", "mass", "weight"],
+    "members": ["rd:MolWt", "rd:ExactMolWt", "md:MW", "md:AMW", "pd:MW", "pd:AMW"]
+  },
+  {
+    "stems": ["донор", "donor", "hbd"],
+    "members": ["rd:NumHDonors", "md:nHBDon", "pd:nHBDon", "pd:nHBDon_Lipinski"]
+  },
+  {
+    "stems": ["акцептор", "acceptor", "hba"],
+    "members": ["rd:NumHAcceptors", "md:nHBAcc", "pd:nHBAcc"]
+  },
+  {
+    "stems": ["тяжел", "heavy", "неводород"],
+    "members": ["rd:HeavyAtomCount", "md:nHeavyAtom", "pd:nHeavyAtom"]
+  },
+  {
+    "stems": ["форм", "разветв", "ветвл", "компакт", "shape", "kappa", "кир", "кер"],
+    "members": ["rd:Kappa1", "rd:Kappa2", "rd:Kappa3", "md:TopoShapeIndex", "pd:topoShape", "pd:geomShape", "rd:Asphericity"]
+  },
+  {
+    "stems": ["инерц", "gyration", "inertia", "инерцион"],
+    "members": ["rd:RadiusOfGyration", "rd:PMI1", "rd:PMI2", "rd:PMI3", "pd:MOMI-X"]
+  },
+  {
+    "stems": ["sp3", "гибридизац", "насыщенн"],
+    "members": ["rd:FractionCSP3"]
+  },
+  {
+    "stems": ["бензольн", "бензол"],
+    "members": ["rd:fr_benzene"]
+  },
+  {
+    "stems": ["растворим", "logs"],
+    "members": ["md:FilterItLogS"]
+  },
+  {
+    "stems": ["кольц", "цикл", "ring", "колец"],
+    "members": ["rd:RingCount", "rd:NumAromaticRings", "md:nRing", "pd:nRing"]
+  },
+  {
+    "stems": ["диаметр", "diameter"],
+    "members": ["pd:topoDiameter", "pd:geomDiameter"]
+  },
+  {
+    "stems": ["информац", "энтроп", "симметр", "entropy"],
+    "members": ["md:IC0", "md:IC1", "md:IC2", "md:IC3", "md:IC4", "md:IC5", "pd:IC0", "pd:IC1", "pd:IC2", "pd:IC3", "pd:IC4", "pd:IC5"]
+  },
+  {
+    "stems": ["полярн", "tpsa"],
+    "members": ["md:TPSA", "pd:TPSA"]
+  },
+  {
+    "stems": ["labute", "лабут", "доступн"],
+    "members": ["rd:LabuteASA", "md:LabuteASA"]
+  },
+  {
+    "stems": ["hallkieralpha"],
+    "members": ["rd:HallKierAlpha"]
+  },
+  {
+    "stems": ["bcut", "спектральн"],
+    "members": ["rd:BCUT2D_CHGHI", "rd:BCUT2D_CHGLO", "rd:BCUT2D_MWHI", "rd:BCUT2D_MWLOW", "rd:BCUT2D_LOGPHI", "rd:BCUT2D_LOGPLOW", "rd:BCUT2D_MRHI", "rd:BCUT2D_MRLOW"]
+  },
+  {
+    "stems": ["связност", "chi"],
+    "members": ["rd:Chi0n", "rd:Chi0v", "rd:Chi1n", "rd:Chi1v", "rd:Chi2n", "rd:Chi2v", "rd:Chi3n", "rd:Chi3v", "rd:Chi4n", "rd:Chi4v"]
+  },
+  {
+    "stems": ["морга", "morgan", "отпечат"],
+    "members": ["rd:FpDensityMorgan1", "rd:FpDensityMorgan2", "rd:FpDensityMorgan3"]
+  },
+  {
+    "stems": ["электро", "тополог", "estate"],
+    "members": ["rd:MaxAbsEStateIndex", "rd:MinAbsEStateIndex", "rd:MinEStateIndex", "rd:MaxEStateIndex"]
+  },
+  {
+    "stems": ["заряд", "гаста", "гаштайг", "charge", "gasteiger"],
+    "members": ["rd:MaxPartialCharge", "rd:MinPartialCharge", "rd:MaxAbsPartialCharge", "rd:MinAbsPartialCharge"]
+  }
+]

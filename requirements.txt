@@ -1,0 +1,6 @@
+mcp
+starlette
+uvicorn
+rapidfuzz
+rdkit
+mordredcommunity
